@@ -1,0 +1,6 @@
+{
+  "name": "TKB",
+  "description": "Hệ thống quản lý Thời khóa biểu, lịch học ...",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
